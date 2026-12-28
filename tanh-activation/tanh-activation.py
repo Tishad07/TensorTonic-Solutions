@@ -6,7 +6,6 @@ def tanh(x: list) -> np.ndarray:
     """
 
     x = np.asarray(x,dtype=float)
-    ans = []
     exp = np.exp(x)
     nExp = np.exp(-x)
 
