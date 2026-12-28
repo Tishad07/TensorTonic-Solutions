@@ -28,6 +28,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Implement Manhattan Distance](https://www.tensortonic.com/problems/manhattan-distance?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute Manhattan distance between equal-length vectors by summing absolute coordinate differences. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 | [Implement Tanh Activation](https://www.tensortonic.com/problems/tanh-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the hyperbolic tangent activation element-wise with outputs bounded between minus one and one. |
+| [Text Chunking](https://www.tensortonic.com/problems/text-chunking?utm_source=github&utm_medium=community&utm_campaign=solutions) | Split text into ordered chunks under the requested size and overlap rules without dropping content. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/tishadalam90?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
