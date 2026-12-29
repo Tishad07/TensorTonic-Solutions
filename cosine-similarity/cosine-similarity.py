@@ -1,3 +1,5 @@
+# Author : Tishad07
+
 import math
 
 def euclideanFunc(a:list) -> float:
