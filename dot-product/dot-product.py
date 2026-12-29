@@ -1,3 +1,5 @@
+# Author : Tishad07
+
 import numpy as np
 
 def dot_product(x: list, y: list) -> float:
