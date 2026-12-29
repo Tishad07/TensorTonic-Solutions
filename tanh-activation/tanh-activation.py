@@ -1,3 +1,5 @@
+# Author : Tishad07
+
 import numpy as np
 
 def tanh(x: list) -> np.ndarray:
