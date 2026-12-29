@@ -1,3 +1,5 @@
+# Author : Tishad07
+
 import numpy as np
 
 def sigmoid(x: list | float) -> np.ndarray | float:
